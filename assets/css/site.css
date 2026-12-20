@@ -1,5 +1,5 @@
 /* ==========================================================================
-   2bstudio — AI creative studio
+   Neshan Studio — AI creative studio
    Palette: black / white / electric lime (#C6FF3D)
    Type: Lexend Exa (display) · Geist (text) · Geist Mono (labels)
    ========================================================================== */
@@ -70,6 +70,7 @@ body::after {
   margin-right: 10px; vertical-align: 1px;
 }
 .eyebrow { display: block; margin-bottom: clamp(20px, 3vw, 36px); }
+.nowrap { white-space: nowrap; }
 
 .btn {
   display: inline-flex; align-items: center;
@@ -115,7 +116,7 @@ body:not(.is-loading) .loader { opacity: 0; visibility: hidden; }
   transition: transform 0.5s var(--ease);
 }
 .nav.is-hidden { transform: translate3d(0, -110%, 0); }
-.brand { display: inline-flex; align-items: center; gap: 6px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; }
 .brand img { height: 34px; width: auto; }
 .brand span { font-family: var(--f-display); font-weight: 300; font-size: 17px; letter-spacing: -0.045em; }
 .nav__links { display: flex; gap: clamp(18px, 3vw, 40px); }
@@ -401,7 +402,9 @@ body:not(.is-loading) .loader { opacity: 0; visibility: hidden; }
 .contact__note { margin-top: 28px; }
 
 .footer { padding: 0 var(--pad) 28px; position: relative; }
-.footer__logo { width: min(460px, 78vw); height: auto; margin: 0 auto clamp(40px, 6vw, 80px); }
+.footer__logo { width: min(300px, 62vw); height: auto; margin: 0 auto 18px; }
+.footer__tagline { text-align: center; color: var(--mute); letter-spacing: 0.32em; text-transform: uppercase; font-size: 12px; margin: 0 0 clamp(40px, 6vw, 80px); }
+.footer__tagline em { font-style: normal; color: var(--lime); }
 .footer__row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; border-top: 1px solid var(--line); padding-top: 20px; }
 .footer__row a:hover { color: var(--lime); }
 
