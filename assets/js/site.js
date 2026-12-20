@@ -1,4 +1,4 @@
-/* 2bstudio portfolio — interactions (no dependencies) */
+/* Neshan Studio portfolio — interactions (no dependencies) */
 (() => {
   'use strict';
 
@@ -59,7 +59,7 @@
         <p>Concept, art direction, key visuals and code were all produced with AI. You have been scrolling a live sample.</p>
       </span>
       <span class="card__meta">
-        <span class="card__title">The 2bstudio website</span>
+        <span class="card__title">The Neshan Studio website</span>
         <span class="card__client mono">Studio / Web experience</span>
       </span>
     </div>`;
@@ -238,7 +238,7 @@
       el.state.textContent = STATES[step];
       lastStep = step;
     }
-    el.seed.textContent = 'Seed 2B-' + String(Math.round(typed * 482913)).padStart(6, '0');
+    el.seed.textContent = 'Seed NS-' + String(Math.round(typed * 482913)).padStart(6, '0');
   }
 
   /* -------------------------------------------------------------- dust */
