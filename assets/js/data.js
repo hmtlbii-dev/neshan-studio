@@ -166,6 +166,17 @@ window.STUDIO = {
       "h": 1920
     },
     {
+      "id": "v60",
+      "cat": "animation",
+      "file": "25-years-later.mp4",
+      "title": "25 Years Later",
+      "client": "Profish",
+      "format": "3D animated brand film",
+      "d": 25.0,
+      "w": 1080,
+      "h": 1920
+    },
+    {
       "id": "v12",
       "cat": "animation",
       "file": "grandmas-kitchen.mp4",
@@ -545,6 +556,17 @@ window.STUDIO = {
       "file": "tooska-light-restaurant.mp4",
       "title": "Tooska Light Restaurant",
       "client": "Tooska",
+      "format": "Campaign game trailer",
+      "d": 20.0,
+      "w": 1080,
+      "h": 1920
+    },
+    {
+      "id": "v59",
+      "cat": "games",
+      "file": "profish-yalda-fish-shop.mp4",
+      "title": "Yalda Night Fish Shop",
+      "client": "Profish",
       "format": "Campaign game trailer",
       "d": 20.0,
       "w": 1080,
